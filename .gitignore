@@ -58,6 +58,7 @@ state/
 # =========================
 # IDE / EDITORS
 # =========================
+.vscode/
 .idea/
 *.swp
 *.swo
@@ -71,11 +72,10 @@ Thumbs.db
 # =========================
 # ENV FILES (SECURITY)
 # =========================
+.env
 *.env
 
 # =========================
 # DOCKER (optional logs)
 # =========================
 docker-compose.override.yml
-config.bat
-node_modules
